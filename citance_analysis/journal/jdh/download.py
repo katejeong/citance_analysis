@@ -1,0 +1,3 @@
+url_list = ['https://journalofdigitalhumanities.org/1-1/','https://journalofdigitalhumanities.org/1-2/','https://journalofdigitalhumanities.org/1-3/',
+            'https://journalofdigitalhumanities.org/2-1/','https://journalofdigitalhumanities.org/2-2/','https://journalofdigitalhumanities.org/3-3/'
+            'https://journalofdigitalhumanities.org/3-1/','https://journalofdigitalhumanities.org/3-2/','https://journalofdigitalhumanities.org/3-3/']
